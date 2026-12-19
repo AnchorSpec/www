@@ -1,0 +1,28 @@
+---
+import '../styles/global.css';
+
+const title = 'Use OpenSpec (its telemetry can be easily disabled, now)';
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="/favicon.ico" />
+    <title>{title}</title>
+    <meta name="description" content="AnchorSpec is retired. Use OpenSpec and set OPENSPEC_TELEMETRY=0." />
+  </head>
+  <body>
+    <main style="max-width: 720px; margin: 0 auto; padding: 96px 24px;">
+      <h1>{title}</h1>
+      <p>AnchorSpec is retired. Use <a href="https://github.com/Fission-AI/OpenSpec">OpenSpec</a> instead.</p>
+      <p>To disable telemetry, set this environment variable, for example in your shell profile:</p>
+      <pre><code>export OPENSPEC_TELEMETRY=0</code></pre>
+      <p>
+        See the <a href="https://github.com/Fission-AI/OpenSpec/blob/main/docs/cli.md#environment-variables">OpenSpec docs</a>
+        for details.
+      </p>
+    </main>
+  </body>
+</html>
